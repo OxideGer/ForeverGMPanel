@@ -10,7 +10,7 @@
 
 [**Download Stable 1.3.0**](https://github.com/OxideGer/ForeverGMPanel/archive/refs/heads/ForeverGMPanel-stable.zip) · [**Download Dev 1.3.2**](https://github.com/OxideGer/ForeverGMPanel/archive/refs/heads/ForeverGMPanel-dev.zip)
 
-[Install](#installation) · [Build an encounter](#build-an-encounter) · [Player support](#player-support) · [Server management](#server-management) · [Command reference](#command-reference) · [Changelog](ForeverGMPanel/CHANGELOG.txt)
+[**📖 Wiki**](https://github.com/OxideGer/ForeverGMPanel/wiki) · [Install](#installation) · [Build an encounter](#build-an-encounter) · [Player support](#player-support) · [Server management](#server-management) · [Command reference](#command-reference) · [Changelog](ForeverGMPanel/CHANGELOG.txt)
 
 </div>
 
