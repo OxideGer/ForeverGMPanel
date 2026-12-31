@@ -11,6 +11,14 @@ you play with that package, you already have it.
 
 This branch moves on when a newer version comes with a ForeverCore package. Newer versions are on the main line `ForeverGMPanel-dev`.
 
-## License
+## Copyright and license
 
-[GPL-2.0](LICENSE)
+Copyright (C) 2026 Tempritscher (OxideGer)
+
+Licensed under the [GNU General Public License, version 2](LICENSE). You may use, change and share this add-on. If you share it, changed or not:
+
+- keep the copyright notices and the license,
+- say clearly what you changed,
+- make the complete source code available under the same license.
+
+Passing this code off as your own or putting it into a closed-source project is not allowed.
