@@ -1,18 +1,16 @@
 # ForeverGM Panel
 
-World of Warcraft add-on: the Game Master window for ForeverCore servers. Items, spells and professions, creatures, objects, teleports,
-world events, server and bot control without typing commands.
+World of Warcraft add-on: the Game Master window for ForeverCore servers.
 
-**Install:** copy the folder `ForeverGMPanel` into `Interface/AddOns`. German and English guides are inside it.
+**This branch is the stable version: 1.3.0.** It is the one that comes with the ForeverCore package of the launcher (0.1.42 to 0.1.45.2), file for file. If
+you play with that package, you already have it.
+
+**Install by hand:** copy the folder `ForeverGMPanel` into `Interface/AddOns`. Guides are inside it.
 
 **What changed in each version:** [CHANGELOG.txt](ForeverGMPanel/CHANGELOG.txt)
 
-## Branches
+This branch moves on when a newer version comes with a ForeverCore package. Newer versions are on the main line `ForeverGMPanel-dev`.
 
-| Branch | Holds |
-|---|---|
-| `ForeverGMPanel-dev` | the main line, always the newest version |
-| `ForeverGMPanel-beta/<version>` | exactly that version, for example `ForeverGMPanel-beta/1.3.2` |
+## License
 
-The panel is edited in the server module PlayerbotV2; every new version is copied here. The files of versions before 1.3.0 were not kept,
-the changelog still describes them. Texts for Discord posts are in `discord/`.
+[GPL-2.0](LICENSE)
