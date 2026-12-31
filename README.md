@@ -1,5 +1,7 @@
 # ForeverGM Panel
 
+![ForeverGM Panel – A Game Master summons a dragon above a world map](assets/forever-gm-panel.png)
+
 World of Warcraft add-on: the Game Master window for ForeverCore servers. Items, spells and professions, creatures, objects, teleports,
 world events, server and bot control without typing commands.
 
