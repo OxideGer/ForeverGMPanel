@@ -1,0 +1,225 @@
+{
+  "repository": "ForeverGMPanel",
+  "languages": {
+    "en": {
+      "name": "English",
+      "contents": "Contents",
+      "titles": {
+        "Home": "Home",
+        "Getting-Started": "Getting started",
+        "Safety-Guide": "Safety guide",
+        "Event-Tutorials": "Event tutorials",
+        "Teleportation": "Teleportation",
+        "World-Building": "World building",
+        "Creature-Management": "Creature management",
+        "World-Events": "World events",
+        "GM-Tools": "GM Tools",
+        "Player-Management": "Player management",
+        "Item-Browser": "Item browser",
+        "Spells-and-Professions": "Spells and professions",
+        "Bot-Administration": "Bot administration",
+        "Server-Administration": "Server administration",
+        "Console-and-Commands": "Console and commands",
+        "Troubleshooting": "Troubleshooting"
+      }
+    },
+    "de": {
+      "name": "Deutsch",
+      "contents": "Inhalt",
+      "titles": {
+        "Home": "Startseite",
+        "Getting-Started": "Erste Schritte",
+        "Safety-Guide": "Sicherheitsleitfaden",
+        "Event-Tutorials": "Event-Anleitungen",
+        "Teleportation": "Teleportation",
+        "World-Building": "Weltgestaltung",
+        "Creature-Management": "Kreaturenverwaltung",
+        "World-Events": "Weltereignisse",
+        "GM-Tools": "GM-Werkzeuge",
+        "Player-Management": "Spielerverwaltung",
+        "Item-Browser": "Gegenstandssuche",
+        "Spells-and-Professions": "Zauber und Berufe",
+        "Bot-Administration": "Botverwaltung",
+        "Server-Administration": "Serververwaltung",
+        "Console-and-Commands": "Konsole und Befehle",
+        "Troubleshooting": "Fehlerbehebung"
+      }
+    },
+    "ru": {
+      "name": "Русский",
+      "contents": "Содержание",
+      "titles": {
+        "Home": "Главная",
+        "Getting-Started": "Начало работы",
+        "Safety-Guide": "Безопасность",
+        "Event-Tutorials": "Сценарии мероприятий",
+        "Teleportation": "Телепортация",
+        "World-Building": "Обустройство мира",
+        "Creature-Management": "Управление существами",
+        "World-Events": "Игровые события",
+        "GM-Tools": "Инструменты ГМа",
+        "Player-Management": "Управление игроками",
+        "Item-Browser": "Поиск предметов",
+        "Spells-and-Professions": "Заклинания и профессии",
+        "Bot-Administration": "Управление ботами",
+        "Server-Administration": "Управление сервером",
+        "Console-and-Commands": "Консоль и команды",
+        "Troubleshooting": "Решение проблем"
+      }
+    },
+    "fr": {
+      "name": "Français",
+      "contents": "Sommaire",
+      "titles": {
+        "Home": "Accueil",
+        "Getting-Started": "Premiers pas",
+        "Safety-Guide": "Précautions",
+        "Event-Tutorials": "Organiser des animations",
+        "Teleportation": "Téléportation",
+        "World-Building": "Aménagement du monde",
+        "Creature-Management": "Gestion des créatures",
+        "World-Events": "Événements mondiaux",
+        "GM-Tools": "Outils MJ",
+        "Player-Management": "Gestion des joueurs",
+        "Item-Browser": "Recherche d’objets",
+        "Spells-and-Professions": "Sorts et métiers",
+        "Bot-Administration": "Gestion des bots",
+        "Server-Administration": "Administration du serveur",
+        "Console-and-Commands": "Console et commandes",
+        "Troubleshooting": "Dépannage"
+      }
+    },
+    "es": {
+      "name": "Español",
+      "contents": "Índice",
+      "titles": {
+        "Home": "Inicio",
+        "Getting-Started": "Primeros pasos",
+        "Safety-Guide": "Precauciones",
+        "Event-Tutorials": "Organización de eventos",
+        "Teleportation": "Teletransporte",
+        "World-Building": "Diseño del mundo",
+        "Creature-Management": "Gestión de criaturas",
+        "World-Events": "Eventos del mundo",
+        "GM-Tools": "Herramientas de MJ",
+        "Player-Management": "Gestión de jugadores",
+        "Item-Browser": "Buscador de objetos",
+        "Spells-and-Professions": "Hechizos y profesiones",
+        "Bot-Administration": "Gestión de bots",
+        "Server-Administration": "Administración del servidor",
+        "Console-and-Commands": "Consola y comandos",
+        "Troubleshooting": "Solución de problemas"
+      }
+    },
+    "it": {
+      "name": "Italiano",
+      "contents": "Indice",
+      "titles": {
+        "Home": "Pagina iniziale",
+        "Getting-Started": "Primi passi",
+        "Safety-Guide": "Precauzioni",
+        "Event-Tutorials": "Organizzare eventi",
+        "Teleportation": "Teletrasporto",
+        "World-Building": "Allestire il mondo",
+        "Creature-Management": "Gestione delle creature",
+        "World-Events": "Eventi mondiali",
+        "GM-Tools": "Strumenti del GM",
+        "Player-Management": "Gestione dei giocatori",
+        "Item-Browser": "Ricerca oggetti",
+        "Spells-and-Professions": "Incantesimi e professioni",
+        "Bot-Administration": "Gestione dei bot",
+        "Server-Administration": "Amministrazione del server",
+        "Console-and-Commands": "Console e comandi",
+        "Troubleshooting": "Risoluzione dei problemi"
+      }
+    },
+    "pt-BR": {
+      "name": "Português (Brasil)",
+      "contents": "Índice",
+      "titles": {
+        "Home": "Início",
+        "Getting-Started": "Primeiros passos",
+        "Safety-Guide": "Cuidados de segurança",
+        "Event-Tutorials": "Como organizar eventos",
+        "Teleportation": "Teletransporte",
+        "World-Building": "Montagem de cenários",
+        "Creature-Management": "Gerenciamento de criaturas",
+        "World-Events": "Eventos mundiais",
+        "GM-Tools": "Ferramentas de MJ",
+        "Player-Management": "Gerenciamento de jogadores",
+        "Item-Browser": "Busca de itens",
+        "Spells-and-Professions": "Feitiços e profissões",
+        "Bot-Administration": "Gerenciamento de bots",
+        "Server-Administration": "Administração do servidor",
+        "Console-and-Commands": "Console e comandos",
+        "Troubleshooting": "Solução de problemas"
+      }
+    },
+    "ko": {
+      "name": "한국어",
+      "contents": "목차",
+      "titles": {
+        "Home": "홈",
+        "Getting-Started": "시작하기",
+        "Safety-Guide": "안전 수칙",
+        "Event-Tutorials": "이벤트 진행 가이드",
+        "Teleportation": "순간이동",
+        "World-Building": "월드 꾸미기",
+        "Creature-Management": "생물 관리",
+        "World-Events": "월드 이벤트",
+        "GM-Tools": "GM 도구",
+        "Player-Management": "플레이어 관리",
+        "Item-Browser": "아이템 검색",
+        "Spells-and-Professions": "주문과 전문 기술",
+        "Bot-Administration": "봇 관리",
+        "Server-Administration": "서버 관리",
+        "Console-and-Commands": "콘솔과 명령어",
+        "Troubleshooting": "문제 해결"
+      }
+    },
+    "zh-CN": {
+      "name": "简体中文",
+      "contents": "目录",
+      "titles": {
+        "Home": "首页",
+        "Getting-Started": "入门指南",
+        "Safety-Guide": "安全指南",
+        "Event-Tutorials": "活动策划教程",
+        "Teleportation": "传送",
+        "World-Building": "场景搭建",
+        "Creature-Management": "生物管理",
+        "World-Events": "世界事件",
+        "GM-Tools": "GM 工具",
+        "Player-Management": "玩家管理",
+        "Item-Browser": "物品搜索",
+        "Spells-and-Professions": "法术与专业",
+        "Bot-Administration": "机器人管理",
+        "Server-Administration": "服务器管理",
+        "Console-and-Commands": "控制台与命令",
+        "Troubleshooting": "常见问题"
+      }
+    },
+    "zh-TW": {
+      "name": "繁體中文",
+      "contents": "目錄",
+      "titles": {
+        "Home": "首頁",
+        "Getting-Started": "入門指南",
+        "Safety-Guide": "安全指南",
+        "Event-Tutorials": "活動規劃教學",
+        "Teleportation": "傳送",
+        "World-Building": "場景布置",
+        "Creature-Management": "生物管理",
+        "World-Events": "世界事件",
+        "GM-Tools": "GM 工具",
+        "Player-Management": "玩家管理",
+        "Item-Browser": "物品搜尋",
+        "Spells-and-Professions": "法術與專業技能",
+        "Bot-Administration": "機器人管理",
+        "Server-Administration": "伺服器管理",
+        "Console-and-Commands": "主控台與指令",
+        "Troubleshooting": "疑難排解"
+      }
+    }
+  }
+}

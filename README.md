@@ -6,6 +6,11 @@
 
 ![ForeverGM Panel – A Game Master summons a dragon above a world map](assets/forever-gm-panel.png)
 
+<!-- languages:start -->
+🌐 **English** · [Deutsch](docs/readme/README.de.md) · [Русский](docs/readme/README.ru.md) · [Français](docs/readme/README.fr.md) · [Español](docs/readme/README.es.md)<br>
+[Italiano](docs/readme/README.it.md) · [Português (Brasil)](docs/readme/README.pt-BR.md) · [한국어](docs/readme/README.ko.md) · [简体中文](docs/readme/README.zh-CN.md) · [繁體中文](docs/readme/README.zh-TW.md)
+<!-- languages:end -->
+
 **WoW Forever** · **ForeverCore** · **11 GM pages** · **12 localizations**
 
 [**Download Stable 1.3.0**](https://github.com/OxideGer/ForeverGMPanel/archive/refs/heads/ForeverGMPanel-stable.zip) · [**Download Dev 1.3.2**](https://github.com/OxideGer/ForeverGMPanel/archive/refs/heads/ForeverGMPanel-dev.zip)
